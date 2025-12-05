@@ -1,0 +1,21 @@
+Gene Ontology (cellular component), Count
+membrane [GO:0016020],367
+plasma membrane [GO:0005886],282
+cytoplasm [GO:0005737],243
+cytosol [GO:0005829],185
+cytosolic large ribosomal subunit [GO:0022625],17
+cytosol [GO:0005829]; protein-DNA complex [GO:0032993],15
+ribonucleoprotein complex [GO:1990904]; ribosome [GO:0005840],14
+ATP-binding cassette (ABC) transporter complex [GO:0043190],13
+extracellular region [GO:0005576],11
+outer membrane-bounded periplasmic space [GO:0030288],11
+cytosolic small ribosomal subunit [GO:0022627],7
+DNA-directed RNA polymerase complex [GO:0000428],5
+endospore-forming forespore [GO:0042601],5
+plasma membrane [GO:0005886]; proton-transporting ATP synthase complex [GO:0045259],5
+small ribosomal subunit [GO:0015935],5
+acetyl-CoA carboxylase complex [GO:0009317],4
+ATP-binding cassette (ABC) transporter complex [GO:0043190]; cell envelope [GO:0030313]; periplasmic space [GO:0042597],4
+cell envelope [GO:0030313],4
+cytoplasm [GO:0005737]; membrane [GO:0016020],4
+large ribosomal subunit [GO:0015934],4

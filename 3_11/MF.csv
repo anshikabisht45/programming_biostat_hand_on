@@ -1,0 +1,21 @@
+Gene Ontology (molecular function),Count
+DNA binding [GO:0003677],60
+ATP binding [GO:0005524]; ATP hydrolysis activity [GO:0016887],43
+transmembrane transporter activity [GO:0022857],40
+hydrolase activity [GO:0016787],34
+DNA binding [GO:0003677]; DNA-binding transcription factor activity [GO:0003700],32
+serine-type endopeptidase activity [GO:0004252],24
+"acyltransferase activity, transferring groups other than amino-acyl groups [GO:0016747]",23
+oxidoreductase activity [GO:0016491],18
+rRNA binding [GO:0019843]; structural constituent of ribosome [GO:0003735],17
+metalloendopeptidase activity [GO:0004222],14
+phosphorelay response regulator activity [GO:0000156]; transcription cis-regulatory region binding [GO:0000976],14
+DNA binding [GO:0003677]; sigma factor activity [GO:0016987],13
+DNA-binding transcription factor activity [GO:0003700]; transcription cis-regulatory region binding [GO:0000976],13
+metal ion binding [GO:0046872],12
+structural constituent of ribosome [GO:0003735],12
+RNA binding [GO:0003723],11
+ATP binding [GO:0005524]; phosphorelay sensor kinase activity [GO:0000155],10
+DNA-binding transcription factor activity [GO:0003700],10
+peptidase activity [GO:0008233],10
+endonuclease activity [GO:0004519],9

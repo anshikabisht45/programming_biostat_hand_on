@@ -1,0 +1,4 @@
+Sample_ID,Gene_ID,Expression_Level,Tissue,Condition,Fold_Change,P_Value,Species
+S2,GeneB,15.8,Kidney,Treated,2.3,0.01,Homo sapiens
+S4,GeneA,18.0,Kidney,Treated,1.5,0.03,Homo sapiens
+S5,GeneD,20.3,Liver,Treated,3.0,0.005,Homo sapiens
